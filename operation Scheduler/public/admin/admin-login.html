@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Login - Operation Scheduler</title>
+  <link rel="stylesheet" href="../css/admin-login.css">
+  <script type="module" src="../js/admin-login.js" defer></script>
+</head>
+<body>
+
+  
+  <nav class="navbar">
+    <div class="logo">
+      <a href="../index.html"><img src="../images/logo.png" alt="Hospital Logo" /></a>
+    </div>
+    <div class="nav-buttons">
+      <button onclick="location.href='admin-login.html'">Admin Login</button>
+      <button onclick="location.href='../user/user-login.html'">User Login</button>
+      <button onclick="location.href='../register.html'">Register</button>
+    </div>
+  </nav>
+
+  
+  <div class="form-container">
+    <h2>Admin Login</h2>
+    <form id="adminLoginForm">
+      <input id="email" type="email" placeholder="Admin Email" required />
+      <input id="password" type="password" placeholder="Password" required />
+      <button type="submit">Login</button>
+    </form>
+    <p id="message" class="message"></p>
+  </div>
+
+
+  <footer>
+    &copy; 2025 Operation Scheduler | Developed by Supriya
+  </footer>
+
+</body>
+</html>

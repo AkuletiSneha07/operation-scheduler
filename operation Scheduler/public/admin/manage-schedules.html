@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Manage Operation Schedules</title>
+  <link rel="stylesheet" href="../css/manage-schedules.css" />
+  <script type="module" src="../js/manage-schedules.js"></script>
+</head>
+<body>
+  
+  <nav class="navbar">
+    <div class="logo">
+      <a href="admin-home.html"><img src="../images/logo.png" alt="Logo"></a>
+    </div>
+    <div class="nav-buttons">
+      <button onclick="location.href='admin-home.html'">Home</button>
+    </div>
+  </nav>
+
+  
+  <div class="dashboard-container">
+    <h1>Manage Operation Schedules</h1>
+    <table id="scheduleTable">
+      <thead>
+        <tr>
+          <th>OT ID</th>
+          <th>Surgery Time</th>
+          <th>Anesthetist</th>
+          <th>Medic</th>
+          <th>Nurse</th>
+          <th>Pre/Post Events</th>
+          <th>Remarks</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+      </tbody>
+    </table>
+  </div>
+
+  
+  <div id="editModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">&times;</span>
+      <h3>Edit Schedule</h3>
+      <form id="editForm">
+        <input type="hidden" id="editId">
+        <input type="text" id="editOtId" placeholder="OT ID" required>
+        <input type="datetime-local" id="editSurgeryTime" required>
+        <input type="text" id="editAnesthetist" placeholder="Anesthetist" required>
+        <input type="text" id="editMedic" placeholder="Assistant Surgeon">
+        <input type="text" id="editNurse" placeholder="Nurse(s)">
+        <textarea id="editEvents" placeholder="Pre/Post Events"></textarea>
+        <textarea id="editRemarks" placeholder="Doctor's Remarks"></textarea>
+        <button type="submit">Update</button>
+      </form>
+    </div>
+  </div>
+
+  
+  <footer>
+    &copy; 2025 Operation Scheduler | Developed by Supriya
+  </footer>
+</body>
+</html>

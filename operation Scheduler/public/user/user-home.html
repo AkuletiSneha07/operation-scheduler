@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>User Home - Operation Scheduler</title>
+  <link rel="stylesheet" href="../css/user-home.css" />
+  <script type="module" src="../js/user-home.js"></script>
+</head>
+<body>
+  
+  <nav class="navbar">
+    <div class="logo">
+      <a href="#"><img src="../images/logo.png" alt="Logo" /></a>
+    </div>
+    <div class="nav-buttons">
+      <button onclick="location.href='user-home.html'">Home</button>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </nav>
+
+  
+  <div class="home-container">
+    <h1>Welcome to Operation Scheduler</h1>
+    <div class="card-container">
+      <div class="card" onclick="location.href='view-schedules.html'">
+        <h3>View Operation Schedule</h3>
+        <p>Check your scheduled surgeries and operations.</p>
+      </div>
+      <div class="card" onclick="location.href='view-doctors.html'">
+        <h3>View Doctors</h3>
+        <p>Browse list of doctors and specialists.</p>
+      </div>
+      <div class="card" onclick="location.href='my-appointments.html'">
+        <h3>View Appointments</h3>
+        <p>Check your upcoming appointments and bookings.</p>
+      </div>
+    </div>
+  </div>
+
+  
+  <footer>
+    &copy; 2025 Operation Scheduler | Developed by Supriya
+  </footer>
+</body>
+</html>

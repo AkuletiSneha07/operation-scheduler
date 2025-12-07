@@ -1,0 +1,100 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  
+  background-size: cover;
+  color: #5b00ee;
+}
+
+.navbar {
+  display: flex;
+  flex-wrap: wrap; 
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  background-color: rgba(0, 0, 50, 0.85);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 999;
+  box-sizing: border-box;
+}
+
+
+.logo img {
+  height: 50px;
+}
+
+
+.nav-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px; 
+}
+
+
+.nav-buttons button {
+  padding: 10px 20px;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  background-color: #ffffff;
+  color: #003366;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.nav-buttons button:hover {
+  background-color: #ddd;
+}
+
+.dashboard-container {
+  padding-top: 110px;
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+}
+
+.card {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #000;
+}
+
+input, button {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+input::placeholder {
+  font-size: 14px;
+  color: #999;
+}
+
+button[type="submit"] {
+  background-color: #00bfff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+  background-color: #009acd;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: rgba(0, 0, 50, 0.9);
+  color: white;
+  text-align: center;
+  padding: 10px;
+}

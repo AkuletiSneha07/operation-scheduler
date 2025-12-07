@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Dashboard - Operation Scheduler</title>
+  <link rel="stylesheet" href="../css/admin-home.css" />
+  <script type="module" src="../js/admin-home.js" defer></script>
+</head>
+<body>
+
+ 
+  <nav class="navbar">
+    <div class="logo">
+      <a href="../index.html"><img src="../images/logo.png" alt="Logo" /></a>
+    </div>
+    <div class=".nav-buttons">
+      <button id="logoutBtn">Logout</button>
+    </div>
+  </nav>
+
+ 
+  <div class="dashboard-container">
+    <h1>Welcome, Admin</h1>
+    
+    <div class="card-container">
+      <div class="card" onclick="location.href='view-appointments.html'">View OT Schedules</div>
+      <div class="card" onclick="location.href='post-schedule.html'">Post Operation Schedule</div>
+      <div class="card" onclick="location.href='manage-schedules.html'">Manage Operation Schedule</div>
+      <div class="card" onclick="location.href='post-doctor.html'">Post Doctor Details</div>
+      <div class="card" onclick="location.href='manage-doctors.html'">Manage Doctor Details</div>
+      
+      
+    </div>
+  </div>
+
+  
+  <footer>
+    &copy; 2025 Operation Scheduler | Developed by Supriya
+  </footer>
+
+</body>
+</html>
+

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Post Operation Schedule</title>
+  <link rel="stylesheet" href="../css/post-schedule.css">
+  <script type="module" src="../js/post-schedule.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo"><a href="admin-home.html"><img src="../images/logo.png" alt="Logo"></a></div>
+    <div class="nav-buttons">
+      <button onclick="location.href='admin-home.html'">Home</button>
+    </div>
+  </nav>
+
+  <div class="dashboard-container">
+    <h1>Post Operation Schedule</h1>
+    <form id="scheduleForm" class="card">
+      <input type="text" id="otId" placeholder="OT ID" required><br>
+      <input type="datetime-local" id="surgeryTime" required><br>
+      <input type="text" id="anesthetist" placeholder="Anesthesiologist" required><br>
+      <input type="text" id="medic" placeholder="Assistant Surgeon (optional)"><br>
+      <input type="text" id="nurse" placeholder="OT Nurse(s) (optional)"><br>
+      <textarea id="prePostEvents" placeholder="Pre/Post Events"></textarea><br>
+      <textarea id="surgeryReport" placeholder="Surgical Report"></textarea><br>
+      <textarea id="remarks" placeholder="Doctor's Remarks"></textarea><br>
+      <input type="text" id="itemsRequired" placeholder="Special Drugs/Instruments"><br>
+      <button type="submit">Submit Schedule</button>
+    </form>
+  </div>
+
+  <footer>&copy; 2025 Operation Scheduler | Developed by Supriya</footer>
+</body>
+</html>

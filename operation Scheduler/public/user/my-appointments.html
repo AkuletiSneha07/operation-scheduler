@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Appointment</title>
+  <link rel="stylesheet" href="../css/my-appointments.css" />
+  <script type="module" src="../js/my-appointments.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo"><a href="user-home.html"><img src="../images/logo.png" alt="Logo" /></a></div>
+    <div class="nav-buttons">
+      <button onclick="location.href='user-home.html'">Home</button>
+    </div>
+  </nav>
+
+  <div class="dashboard-container">
+    <h2>Search My Appointment by OT ID</h2>
+    <div class="search-container">
+      <input type="text" id="otSearch" placeholder="Enter OT ID" />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <table id="resultTable" style="display: none;">
+      
+        <thead>
+            <tr>
+                <th>OT ID</th>
+                <th>Doctor</th>
+                <th>User Name</th>
+                <th>Age</th>
+                <th>Gender</th>
+                <th>Contact</th>
+                <th>Date & Time</th>
+            </tr>
+        </thead>
+      <tbody></tbody>
+</table>
+
+
+    <p id="message"></p>
+  </div>
+
+  <footer>&copy; 2025 Operation Scheduler | Developed by Supriya</footer>
+</body>
+</html>

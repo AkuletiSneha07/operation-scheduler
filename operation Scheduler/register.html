@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Register - Operation Scheduler</title>
+  <link rel="stylesheet" href="./public/css/register.css" />
+  <script type="module" src="register.js" defer></script>
+</head>
+<body>
+
+  
+  <nav class="navbar">
+    <div class="logo">
+      <a href="index.html"><img src="images/logo.png" alt="Hospital Logo" /></a>
+    </div>
+    <div class="nav-buttons">
+      <button onclick="location.href='admin/admin-login.html'">Admin Login</button>
+      <button onclick="location.href='user/user-login.html'">User Login</button>
+      <button onclick="location.href='register.html'">Register</button>
+    </div>
+  </nav>
+
+  
+  <div class="form-container">
+    <h2>Register</h2>
+    <form id="registerForm">
+      <input type="email" id="regEmail" placeholder="Email" required />
+      <input type="password" id="regPass" placeholder="Password" required />
+      <label>
+        <input type="checkbox" id="isAdmin" />
+        Register as Admin
+      </label>
+      <button type="submit">Register</button>
+    </form>
+    <p id="message" class="message"></p>
+  </div>
+
+  
+  <footer>
+    &copy; 2025 Operation Scheduler | Developed by Supriya
+  </footer>
+
+</body>
+</html>

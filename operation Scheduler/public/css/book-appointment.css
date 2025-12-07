@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f8f8f8;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  background-color: rgba(0, 0, 50, 0.9);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+ box-sizing: border-box;
+}
+
+.logo img {
+  height: 45px;
+}
+
+.nav-buttons button {
+  padding: 10px 16px;
+  border: none;
+  background-color: #fff;
+  color: #003366;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.booking-container {
+  margin-top: 100px;
+  max-width: 400px;
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.booking-container input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #333;
+  border-radius: 5px;
+}
+
+.booking-container button {
+  width: 100%;
+  padding: 10px;
+  background-color: #007acc;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.booking-container button:hover {
+  background-color: #005fa3;
+}
+
+
+#message {
+  margin-top: 15px;
+  font-weight: bold;
+  color: green;
+}
+
+
+footer {
+  background-color: rgba(0, 0, 50, 0.9);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}

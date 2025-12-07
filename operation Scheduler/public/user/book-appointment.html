@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Appointment</title>
+  <link rel="stylesheet" href="../css/book-appointment.css" />
+  <script type="module" src="../js/book-appointment.js"></script>
+</head>
+<body>
+  
+  <nav class="navbar">
+    <div class="logo"><a href="user-home.html"><img src="../images/logo.png" alt="Logo"></a></div>
+    <div class="nav-buttons">
+      <button onclick="location.href='user-home.html'">Home</button>
+    </div>
+  </nav>
+
+  
+  <div class="booking-container">
+    <h2>Book an Appointment</h2>
+    <form id="appointmentForm">
+      <input type="text" id="otId" placeholder="OT ID" readonly>
+      <input type="text" id="doctorName" placeholder="Doctor Name" readonly>
+      <input type="text" id="userName" placeholder="Your Name" required>
+      <input type="number" id="age" placeholder="Your Age" required>
+      <input type="text" id="gender" placeholder="Gender" required>
+      <input type="text" id="contact" placeholder="Mobile Number" required>
+      <input type="datetime-local" id="appointmentTime" required>
+      <button type="submit">Book Appointment</button>
+    </form>
+    <p id="message"></p>
+  </div>
+
+ 
+  <footer>
+    &copy; 2025 Operation Scheduler | Developed by Supriya
+  </footer>
+</body>
+</html>
